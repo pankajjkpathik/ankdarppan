@@ -20,6 +20,7 @@ const Blog = lazy(() => import("./pages/Blog.tsx"));
 const BlogPost = lazy(() => import("./pages/BlogPost.tsx"));
 const AboutUs = lazy(() => import("./pages/AboutUs.tsx"));
 const Services = lazy(() => import("./pages/Services.tsx"));
+const Reports = lazy(() => import("./pages/Reports.tsx"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy.tsx"));
 const RefundPolicy = lazy(() => import("./pages/RefundPolicy.tsx"));
 const TermsAndConditions = lazy(() => import("./pages/TermsAndConditions.tsx"));
@@ -66,6 +67,7 @@ const App = () => (
               <Route path="/" element={<><PageSEO title="Ank Darppan - Expert Numerology Consultant | Unlock Your Destiny" description="India's trusted numerology consultant. Loshu Grid reports, Vedic numerology, marriage compatibility, mobile number consultations & more." /><Index /></>} />
               <Route path="/about" element={<AboutUs />} />
               <Route path="/services" element={<Services />} />
+              <Route path="/reports" element={<Reports />} />
               <Route path="/book" element={<BookNow />} />
               <Route path="/shop" element={<><PageSEO title="Shop Spiritual Products | Ank Darppan" description="Explore our handpicked collection of spiritual products, crystals, and numerology reports." /><Shop /></>} />
               <Route path="/blog" element={<Blog />} />
